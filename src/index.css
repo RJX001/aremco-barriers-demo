@@ -1,0 +1,76 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-canvas: #ffffff;
+  --color-surface: #f5f6f8;
+  --color-charcoal: #141619;
+  --color-body: #4b5563;
+  --color-muted: #6b7280;
+  --color-border: #e2e5ea;
+  --color-brand: #f2b705;
+  --color-brand-hover: #dda604;
+  --radius-arch: 3px;
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply m-0 bg-canvas font-sans text-body antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply text-charcoal tracking-tight;
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer components {
+  .btn-brand {
+    @apply inline-flex items-center justify-center rounded-[3px] bg-brand px-5 py-2.5 text-sm font-bold text-charcoal transition-colors hover:bg-brand-hover;
+  }
+  .btn-outline-dark {
+    @apply inline-flex items-center justify-center rounded-[3px] border border-border bg-white px-5 py-2.5 text-sm font-semibold text-charcoal transition-colors hover:bg-surface;
+  }
+  .section-eyebrow {
+    @apply flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.12em] text-muted;
+  }
+  .eyebrow-bar {
+    @apply h-4 w-1 shrink-0 bg-brand;
+  }
+  .utility-link {
+    @apply text-white/85 transition-colors hover:text-brand;
+  }
+  .brand-lockup {
+    @apply inline-flex items-stretch gap-3 text-left;
+  }
+  .brand-lockup-bar {
+    @apply w-1 shrink-0 self-stretch bg-brand;
+  }
+  .nav-link {
+    @apply inline-flex items-center border-b-2 border-transparent px-2.5 py-3 text-sm font-semibold text-charcoal transition-colors hover:text-body;
+  }
+  .nav-link-active {
+    @apply border-brand text-charcoal;
+  }
+  .quote-count {
+    @apply inline-flex min-h-5 min-w-5 items-center justify-center rounded-[3px] bg-brand px-1.5 text-xs font-bold leading-none text-charcoal;
+  }
+  .footer-heading {
+    @apply text-xs font-bold uppercase tracking-[0.12em] text-brand;
+  }
+  .footer-link {
+    @apply text-left text-sm text-white/80 transition-colors hover:text-brand;
+  }
+  .utility-link:focus-visible,
+  .nav-link:focus-visible,
+  .footer-link:focus-visible,
+  .brand-lockup:focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 2px;
+  }
+}
