@@ -1,5 +1,6 @@
 import { useEffect, useId, useRef, useState } from 'react'
 import { useApp } from '../../context/AppContext.jsx'
+import ProductImage from './ProductImage.jsx'
 
 const FINISH_OPTIONS = [
   'Galvanised',
@@ -139,6 +140,11 @@ export default function ProductSpecModal({ product, onClose }) {
         </div>
 
         <div className="overflow-y-auto px-5 py-5 sm:px-6">
+          <ProductImage
+            src={product.image}
+            alt=""
+            className="mb-5 aspect-[16/10] w-full object-cover bg-canvas"
+          />
           <p id={summaryId} className="text-sm leading-relaxed text-body">
             {product.summary}
           </p>

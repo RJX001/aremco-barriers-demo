@@ -2,6 +2,7 @@ import { useEffect, useId, useMemo, useRef, useState } from 'react'
 import productsData from '../../data/products-data.json'
 import { useApp } from '../../context/AppContext.jsx'
 import ProductSpecModal from './ProductSpecModal.jsx'
+import ProductImage from './ProductImage.jsx'
 
 const FINISH_FILTERS = [
   { id: 'all', label: 'All Finishes' },
@@ -53,7 +54,13 @@ function sortProducts(products, sortId) {
 
 function ProductCard({ product, showCategory, justAdded, onOpenSpecs, onAdd }) {
   return (
-    <article className="flex h-full flex-col border border-border bg-white p-5">
+    <article className="flex h-full flex-col overflow-hidden border border-border bg-white">
+      <ProductImage
+        src={product.image}
+        alt=""
+        className="h-40 w-full object-cover bg-canvas"
+      />
+      <div className="flex flex-1 flex-col p-5">
       <div className="flex items-start justify-between gap-3">
         <p className="text-xs font-semibold tracking-[0.08em] text-muted">{product.sku}</p>
         <span className="mt-1 h-1 w-8 shrink-0 bg-brand" aria-hidden="true" />
@@ -84,6 +91,7 @@ function ProductCard({ product, showCategory, justAdded, onOpenSpecs, onAdd }) {
           Added to your quote list
         </p>
       ) : null}
+      </div>
     </article>
   )
 }

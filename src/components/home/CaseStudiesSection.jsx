@@ -1,12 +1,12 @@
 import { useApp } from '../../context/AppContext.jsx'
+import ProductImage from '../products/ProductImage.jsx'
 
 const studies = [
   {
     client: 'Holiday Inn Express',
     tag: 'Hospitality & Car Park Control',
-    image:
-      'https://images.unsplash.com/photo-1470224114660-3f6686c562eb?auto=format&fit=crop&w=1600&q=80',
-    alt: 'Commercial car park at a hotel',
+    image: '/images/case-holiday-inn-express.jpg',
+    alt: 'Yellow height restriction barrier installed at Holiday Inn Express',
     challenge:
       'Guest parking needed protection from unauthorised high-sided vehicle entry without installing costly automated barriers.',
     solution:
@@ -15,9 +15,8 @@ const studies = [
   {
     client: 'Sulzer',
     tag: 'Industrial & Engineering',
-    image:
-      'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1600&q=80',
-    alt: 'Industrial workshop infrastructure',
+    image: '/images/case-sulzer.jpg',
+    alt: 'Armco crash protection and bollards at Sulzer industrial site',
     challenge:
       'Critical workshop infrastructure required robust perimeter protection from site vehicles and loading operations.',
     solution:
@@ -26,9 +25,8 @@ const studies = [
   {
     client: 'Dudley Council',
     tag: 'Local Authority & Public Sector',
-    image:
-      'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1600&q=80',
-    alt: 'Council-managed green space and car park approach',
+    image: '/images/case-dudley-council.jpg',
+    alt: 'Custom hexagonal bollards supplied for Dudley Council',
     challenge:
       'Council-managed car parks needed consistent height control and removable access for authorised service vehicles.',
     solution:
@@ -60,11 +58,9 @@ export default function CaseStudiesSection() {
               className="grid overflow-hidden rounded-[3px] border border-border bg-white md:grid-cols-5"
             >
               <div className="bg-canvas md:col-span-2">
-                <img
+                <ProductImage
                   src={study.image}
                   alt={study.alt}
-                  loading="lazy"
-                  decoding="async"
                   className="h-56 w-full object-cover md:h-full"
                 />
               </div>

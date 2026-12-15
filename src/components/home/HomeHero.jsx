@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useApp } from '../../context/AppContext.jsx'
 
-export const DEFAULT_HERO = '/images/aremco-hero-barrier.jpg'
+export const DEFAULT_HERO = '/images/hero-height-barrier.jpg'
 
 const SCRIM_STOPS =
   'linear-gradient(90deg, rgba(20, 22, 25, 0.88) 0%, rgba(20, 22, 25, 0.68) 52%, rgba(20, 22, 25, 0.28) 100%)'

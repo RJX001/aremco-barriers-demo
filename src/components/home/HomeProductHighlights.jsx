@@ -1,45 +1,54 @@
 import { useApp } from '../../context/AppContext.jsx'
+import ProductImage from '../products/ProductImage.jsx'
 
 const HIGHLIGHTS = [
   {
     categoryId: 'height-barriers',
     name: 'Height Restriction Barriers',
     summary: 'Single-leaf, double-leaf & fixed overhead barriers',
+    image: '/images/cat-height-barriers.jpg',
   },
   {
     categoryId: 'combination-barriers',
     name: 'Combination Barriers',
     summary: 'Overhead height restrictor + lower lockable swing gate',
+    image: '/images/cat-combination-barriers.jpg',
   },
   {
     categoryId: 'swing-gates',
     name: 'Manual Swing Gates',
     summary: 'Single & double-leaf commercial access gates up to 14m',
+    image: '/images/cat-swing-gates.jpg',
   },
   {
     categoryId: 'removable-bollards',
     name: 'Removable Bollards',
     summary: 'Square, round & anti-ram lift-out security posts',
+    image: '/images/cat-removable-bollards.jpg',
   },
   {
     categoryId: 'telescopic-fixed-bollards',
     name: 'Telescopic & Fixed Bollards',
     summary: 'Retractable, anti-ram static & stainless steel posts',
+    image: '/images/cat-telescopic-bollards.jpg',
   },
   {
     categoryId: 'armco-crash-barriers',
     name: 'Armco Crash Barriers',
     summary: '3.2m W-beams, RSJ/Z-posts, corners & pedestrian ends',
+    image: '/images/cat-armco-barriers.png',
   },
   {
     categoryId: 'impact-protection',
     name: 'Custom Impact Protection',
     summary: 'Hoop barriers, warehouse column guards & wheel guides',
+    image: '/images/cat-impact-protection.jpg',
   },
   {
     categoryId: 'cycle-stands',
     name: 'Cycle Stands & Site Furniture',
     summary: 'Sheffield stands, toast racks & recycled plastic posts',
+    image: '/images/cat-cycle-stands.png',
   },
 ]
 
@@ -81,16 +90,21 @@ export default function HomeProductHighlights() {
               key={item.categoryId}
               type="button"
               onClick={() => openCatalogue(item.categoryId)}
-              className="flex h-full flex-col border border-border bg-white p-5 text-left transition-colors hover:border-charcoal/35"
+              className="flex h-full flex-col overflow-hidden border border-border bg-white text-left transition-colors hover:border-charcoal/35"
             >
-              <span className="text-[11px] font-semibold tracking-[0.14em] text-muted">
+              <ProductImage
+                src={item.image}
+                alt=""
+                className="h-36 w-full object-cover bg-canvas"
+              />
+              <span className="px-5 pt-4 text-[11px] font-semibold tracking-[0.14em] text-muted">
                 {String(index + 1).padStart(2, '0')}
               </span>
-              <span className="mt-3 text-base font-bold tracking-tight text-charcoal">
+              <span className="mt-3 px-5 text-base font-bold tracking-tight text-charcoal">
                 {item.name}
               </span>
-              <span className="mt-2 flex-1 text-sm leading-relaxed text-body">{item.summary}</span>
-              <span className="mt-4 text-xs font-semibold tracking-[0.06em] text-charcoal uppercase">
+              <span className="mt-2 flex-1 px-5 text-sm leading-relaxed text-body">{item.summary}</span>
+              <span className="mt-4 px-5 pb-5 text-xs font-semibold tracking-[0.06em] text-charcoal uppercase">
                 View range →
               </span>
             </button>
