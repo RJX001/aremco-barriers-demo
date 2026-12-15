@@ -37,7 +37,7 @@ const DIRECT_URLS = {
   'cat-removable-bollards.jpg':
     'https://cdn.prod.website-files.com/5dc3ea6651595ba069a958b4/6a574d4855ec2bc1b6b245a1_rem-bolls_optimized.jpg',
   'cat-telescopic-bollards.jpg':
-    'https://cdn.prod.website-files.com/5dc3ea6651595ba069a958b4/6adb5bd68af5fd369eca834d_1.jpg',
+    'https://cdn.prod.website-files.com/5dc3ea6651595ba069a958b4/67595025b85bc4b0c1606136_prod%20id%209071%20(4).jpg',
   'cat-armco-barriers.jpg':
     'https://cdn.prod.website-files.com/5dc3ea6651595ba069a958b4/68ff8517555edf0dede5c0f3_armco.png',
   'cat-impact-protection.jpg':
